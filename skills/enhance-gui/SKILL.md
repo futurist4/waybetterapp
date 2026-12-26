@@ -41,6 +41,7 @@ Apply improvements in this order so changes cascade cleanly across the whole app
 4. **Complete interaction states:** Ensure every interactive control supports `default`, `hover`, `pressed`, `focus-visible`, `selected`, `disabled`, `loading`, and `error`, plus confirmation/undo for destructive actions and actionable error messages.
 5. **Add or refine purposeful motion:** Cover view changes, mount/unmount (keeping elements alive until exit completes), dialogs/drawers/popovers, list reordering/insert/remove, expand/collapse, hover/press/focus feedback, brief confirmation indicators next to the source, and layout-matched loading cross-fades. Never block input, honor OS reduced-motion settings, and eliminate idle repainting.
 6. **Verify accessibility:** Enforce keyboard navigation, tab order, visible focus, `Esc` closing with focus return, `4.5:1` / `3:1` contrast, `24x24` (`44x44` touch) targets, screen-reader / AccessKit roles, and non-color-only signaling.
+7. **Remove AI / internal telemetry strips and robotic copy:** Strip any sub-headers, bars, or inline readouts that expose internal engine names, execution timings, diagnostic counters, or simulated operational telemetry to end users. Replace them with concise, decision-oriented summaries written in natural human language (omitting irrelevant zero-state clauses rather than concatenating rigid template fields), and replace fragile Unicode symbols that risk rendering as missing-glyph boxes with proper active visual states or verified vector icons.
 
 ## Verification and report
 

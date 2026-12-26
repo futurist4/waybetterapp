@@ -62,6 +62,7 @@ Define all tokens in one central place. Never embed raw numeric spacing, color, 
 - Support full keyboard navigation, logical tab order, visible focus, `Esc` to close overlays, and focus return to the trigger.
 - Maintain contrast at least `4.5:1` for normal text and `3:1` for large text and UI controls; never use color as the only signal.
 - Keep pointer targets at least `24x24` (`44x44` for touch) and expose name and role to screen readers (verify AccessKit in custom-drawn Rust UIs).
+- **No AI / internal telemetry strips or robotic copy:** Never surface internal engine names, execution timings, latency counters, or pipe-delimited diagnostic bars in end-user views unless a developer diagnostics mode was explicitly requested. Keep summaries focused solely on what helps the user act next, write natural human copy that omits irrelevant zero-state clauses instead of printing rigid template dumps, and represent active or toggled states with proper visual styling or verified vector icons rather than fragile Unicode symbols that can render as missing-glyph boxes.
 
 ## 5. Purposeful motion
 

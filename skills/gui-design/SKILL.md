@@ -72,6 +72,15 @@ Every interactive element defines: default, hover, pressed, focus-visible, selec
 
 Destructive actions need confirmation or undo. Errors say what happened and what to do next.
 
+## 4.1. No AI / Telemetry Strips & Human Copy
+
+End-user interfaces must present product-level information, never internal engineering diagnostics or AI-generated filler status bars.
+
+- **No internal telemetry or debug strips:** Never add status strips, sub-headers, or inline bars that surface internal engine names, execution timings, latency counters, backend modes, or diagnostic totals unless the user explicitly requested a developer diagnostics or profiling view. Exposing internal mechanics adds visual noise, clips on narrower viewports, and makes finished software look like an unpolished prototype.
+- **Decision-oriented summaries only:** Replace diagnostic strips with concise, user-relevant context that directly supports the user's current action (such as how many items are selected, the space affected, or the result of the last operation).
+- **Natural, human UI copy:** Write direct, plain language. Omit clauses or counters that do not apply to the current state instead of concatenating rigid template fields with zero values, pipe-delimited metric dumps, or artificial infrastructure jargon.
+- **Reliable state signaling over fragile glyphs:** Never rely on arbitrary Unicode symbols that may be missing from system fonts and render as empty fallback boxes. Communicate active, toggled, and selected states through consistent surface fills, border accents, underline indicators, or verified vector icons.
+
 ## 5. Motion (complete coverage, always purposeful)
 
 Animate every change of view or state:

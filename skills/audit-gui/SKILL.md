@@ -39,6 +39,7 @@ Inspect every view and component against all five dimensions:
 3. **Interaction states:** Verify `default`, `hover`, `pressed`, `focus-visible`, `selected`, `disabled`, `loading`, and `error` on every control, plus confirmation/undo on destructive actions and actionable error messages.
 4. **Motion:** Check view changes, mount/unmount exits, dialogs/drawers/popovers, list updates, expand/collapse, hover/press/focus, confirmations, and loading-to-content transitions; check interruptibility, keyboard repeat speed, OS reduced-motion handling, and zero idle CPU repainting.
 5. **Accessibility:** Verify keyboard navigation, logical tab order, visible focus, `Esc` closing with focus return, `4.5:1` / `3:1` contrast, `24x24` (`44x44` touch) target sizing, screen-reader / AccessKit exposure, and non-color-only state cues.
+6. **Content & UI hygiene (No AI / Telemetry Strips):** Flag any end-user status strip or inline bar that surfaces internal engine names, execution timings, latency counters, diagnostic metadata, or simulated operational telemetry when no developer diagnostics view was requested. Also flag robotic template copy that exposes irrelevant zero-state clauses and any Unicode symbols unsupported by system fonts that risk rendering as missing-glyph boxes; require clean, human, decision-oriented copy and proper active visual states instead.
 
 ## 3. Output format
 
