@@ -1,6 +1,6 @@
 # App GUI (`waybetterapp`)
 
-> Credits and acknowledgments: [waybetterui (waybetterui)](https://github.com/waybetterui)
+> Credits and acknowledgments: [waybetterui](https://github.com/waybetterui)
 
 ## What this project is
 

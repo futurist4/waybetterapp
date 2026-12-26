@@ -1,6 +1,8 @@
 ---
 name: gui-design
 description: Use when building, restyling, auditing or fixing the GUI of a desktop or native app (Rust, C++, Windows or web-shell frameworks). Requires visiting the reference sites for the stack before any GUI work. Enforces zero spacing and alignment defects, complete and purposeful motion, full interaction states and accessibility.
+metadata:
+  argument-hint: "[app, view, or audit target]"
 ---
 
 # App GUI: build and audit
@@ -9,7 +11,7 @@ Target: a cohesive, production-grade interface with zero spacing defects and pur
 
 ## 0. Mandatory: visit the references first
 
-Every time you create a GUI from scratch OR edit an existing one (including small fixes), open the sites in "References" BEFORE writing or changing any code. Never skip this because you think you already know the answer.
+Every time you create a GUI from scratch OR edit an existing one (including small fixes), open the sites in [Stack References](./references/stack-references.md) (listed under References below) BEFORE writing or changing any code. Never skip this because you think you already know the answer.
 
 1. Detect the language and framework from the project files (`Cargo.toml`, `CMakeLists.txt`, `*.pro`, `*.csproj`, `*.vcxproj`, `package.json`). New project with no choice made: ask the user.
 2. Open the sites for that stack:
@@ -124,7 +126,7 @@ Framework notes:
 
 ## References
 
-Which ones to open is defined in section 0.
+Full list also maintained in [Stack References](./references/stack-references.md). Which ones to open is defined in section 0.
 
 **Rust:** [egui](https://github.com/emilk/egui) ([docs](https://docs.rs/egui/latest/egui/)) · [Iced](https://iced.rs/) ([repo](https://github.com/iced-rs/iced)) · [Slint](https://slint.dev/) ([repo](https://github.com/slint-ui/slint)) · [GPUI](https://github.com/zed-industries/zed) · [gpui-component](https://github.com/longbridge/gpui-component) · [Tauri](https://tauri.app/) · [Dioxus](https://dioxuslabs.com/) · [Xilem](https://github.com/linebender/xilem) · [Freya](https://github.com/freya-rs/freya) · [Floem](https://github.com/lapce/floem) · [Makepad](https://github.com/makepad/makepad) · [Vizia](https://github.com/vizia/vizia) · [Ribir](https://github.com/RibirX/Ribir)
 
@@ -140,4 +142,4 @@ Which ones to open is defined in section 0.
 
 **Type, color, icons:** [Material Typography](https://m3.material.io/styles/typography/overview) · [Contrast Checker](https://webaim.org/resources/contrastchecker/) · [Lucide](https://lucide.dev/) · [Phosphor](https://phosphoricons.com/) · [Coolors](https://coolors.co/)
 
-**Accessibility:** [WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/) · [AccessKit](https://accesskit.dev/) · [Windows accessibility](https://learn.microsoft.com/en-us/windows/apps/design/accessibility/)
+**Accessibility:** [WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/) · [AccessKit](https://accesskit.dev/) · [Windows accessibility](https://learn.microsoft.com/en-us/windows/apps/design/accessibility/accessibility-overview)

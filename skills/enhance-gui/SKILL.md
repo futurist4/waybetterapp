@@ -39,9 +39,18 @@ Apply improvements in this order so changes cascade cleanly across the whole app
 2. **Refactor shared components:** Normalize equivalent cards, modals, forms, list rows, buttons, inputs, and navigation items so they share identical padding, radii, heights, and state styling.
 3. **Fix layout and spacing:** Enforce container-owned padding and parent-owned gaps (no stacked margins), shared axes and optical icon alignment, uniform row heights, flexible sizing, explicit text overflow rules (wrap, truncate with tooltip, or scroll), and reserved space for spinners, errors, and scrollbars.
 4. **Complete interaction states:** Ensure every interactive control supports `default`, `hover`, `pressed`, `focus-visible`, `selected`, `disabled`, `loading`, and `error`, plus confirmation/undo for destructive actions and actionable error messages.
-5. **Add or refine purposeful motion:** Cover view changes, mount/unmount (keeping elements alive until exit completes), dialogs/drawers/popovers, list reordering/insert/remove, expand/collapse, hover/press/focus feedback, confirmation badges/messages, and layout-matched loading cross-fades. Never block input, honor OS reduced-motion settings, and eliminate idle repainting.
+5. **Add or refine purposeful motion:** Cover view changes, mount/unmount (keeping elements alive until exit completes), dialogs/drawers/popovers, list reordering/insert/remove, expand/collapse, hover/press/focus feedback, brief confirmation indicators next to the source, and layout-matched loading cross-fades. Never block input, honor OS reduced-motion settings, and eliminate idle repainting.
 6. **Verify accessibility:** Enforce keyboard navigation, tab order, visible focus, `Esc` closing with focus return, `4.5:1` / `3:1` contrast, `24x24` (`44x44` touch) targets, screen-reader / AccessKit roles, and non-color-only signaling.
 
 ## Verification and report
 
-Re-test every modified view across smallest, typical, and wide window sizes; `100%`, `125%`, `150%`, and `200%` OS scaling; light, dark, and high contrast; empty, loading, error, disabled, one-item, and thousands-of-items states; and long strings, unbroken words, and roughly 40% longer translations. Compare against initial captures and report honestly what was fixed, verified, and what could not be checked.
+Re-test every modified view across smallest, typical, and wide window sizes; `100%`, `125%`, `150%`, and `200%` OS scaling; light, dark, and high contrast; empty, loading, error, disabled, one-item, and thousands-of-items states; and long strings, unbroken words, and roughly 40% longer translations. Compare against initial captures and report honestly what was fixed, verified and how, and what could not be checked. Never claim a visual check you did not perform.
+
+## Done when
+
+- [ ] Reference sites for the stack opened and reported before editing code
+- [ ] No raw spacing, color, radius, or duration values left in modified components
+- [ ] No overflow, clipping, overlap, or layout jump in any test case
+- [ ] Every interactive element in scope supports all 8 interaction states
+- [ ] No view or element snaps, pops, or vanishes abruptly (except under reduced motion)
+- [ ] Keyboard navigation, contrast, AccessKit/screen-reader metadata, and reduced motion verified

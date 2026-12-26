@@ -72,4 +72,13 @@ Define all tokens in one central place. Never embed raw numeric spacing, color, 
 
 ## Verification
 
-Test every built view across smallest, typical, and wide window sizes; OS scaling at `100%`, `125%`, `150%`, and `200%`; light, dark, and high contrast; empty, loading, error, disabled, single-item, and thousands-of-items states; and long strings, unbroken words, and roughly 40% longer translated text. Report what was built, tested, and what could not be verified.
+Test every built view across smallest, typical, and wide window sizes; OS scaling at `100%`, `125%`, `150%`, and `200%`; light, dark, and high contrast; empty, loading, error, disabled, single-item, and thousands-of-items states; and long strings, unbroken words, and roughly 40% longer translated text. Report what was built, verified and how, and what could not be checked. Never claim a visual check you did not perform.
+
+## Done when
+
+- [ ] Reference sites for the stack opened and reported before writing code
+- [ ] No raw spacing, color, radius, or duration values inside components
+- [ ] No overflow, clipping, overlap, or layout jump in any test case
+- [ ] Every interactive element defines all 8 interaction states
+- [ ] No view or element snaps, pops, or vanishes abruptly (except under reduced motion)
+- [ ] Keyboard navigation, contrast, AccessKit/screen-reader metadata, and reduced motion verified

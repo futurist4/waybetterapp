@@ -1,6 +1,6 @@
 # Stack References
 
-Always open the reference sites matching the project's stack before writing or modifying GUI code. Never invent content from a site that failed to load or requires a login; report it and pick another in the same category.
+Always open the reference sites matching the project's stack before writing or modifying GUI code. Never invent content from a site that failed to load, returned an access block, or requires a login; report it honestly and switch to another source in the same category.
 
 ## Rust
 
@@ -85,4 +85,4 @@ Always open the reference sites matching the project's stack before writing or m
 
 - [WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/)
 - [AccessKit](https://accesskit.dev/)
-- [Windows accessibility](https://learn.microsoft.com/en-us/windows/apps/design/accessibility/)
+- [Windows accessibility](https://learn.microsoft.com/en-us/windows/apps/design/accessibility/accessibility-overview)
