@@ -1,6 +1,7 @@
 ---
 name: build-gui
 description: Build a new desktop or native app GUI from scratch (Rust, C++, Windows, or web-shell frameworks) with unified design tokens, zero spacing defects, full interaction states, purposeful motion, and accessibility.
+license: Apache-2.0
 metadata:
   argument-hint: "[app or view to build]"
 ---

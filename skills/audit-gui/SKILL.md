@@ -1,6 +1,7 @@
 ---
 name: audit-gui
 description: Audit a desktop or native app GUI (Rust, C++, Windows, or web-shell frameworks) across every view, window size, DPI scale, theme, and interaction state, producing a root-cause defect list and verification report.
+license: Apache-2.0
 metadata:
   argument-hint: "[app, views, or flow to audit]"
 ---

@@ -1,0 +1,15 @@
+{
+  "name": "waybetterapp",
+  "owner": {
+    "name": "waybetterui"
+  },
+  "metadata": {
+    "description": "Desktop and native App GUI skill suite for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "waybetterapp",
+      "source": "./"
+    }
+  ]
+}

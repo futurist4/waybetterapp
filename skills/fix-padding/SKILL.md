@@ -1,6 +1,7 @@
 ---
 name: fix-padding
 description: Fix padding, gaps, alignment, overflow, and DPI scaling defects across a desktop or native app GUI (Rust, C++, Windows, or web-shell frameworks) at the root cause via shared spacing tokens and layout rules.
+license: Apache-2.0
 metadata:
   argument-hint: "[screen, component, or layout to fix]"
 ---

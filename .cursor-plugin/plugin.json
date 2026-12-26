@@ -1,0 +1,19 @@
+{
+  "name": "waybetterapp",
+  "version": "1.0.0",
+  "description": "Multi-command App GUI design and audit suite for desktop and native applications.",
+  "author": {
+    "name": "waybetterui"
+  },
+  "homepage": "https://github.com/waybetterui/waybetterapp",
+  "repository": "https://github.com/waybetterui/waybetterapp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+  ],
+  "skills": "./skills/"
+}

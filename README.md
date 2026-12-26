@@ -35,6 +35,21 @@ npx skills add waybetterui/waybetterapp --skill enhance-gui
 npx skills add waybetterui/waybetterapp --skill fix-padding
 ```
 
-For manual installation, copy the folders inside `skills/` into `.agents/skills/` in your project.
+### Claude Code Plugin / Marketplace
+
+```text
+/plugin marketplace add waybetterui/waybetterapp
+/plugin install waybetterapp@waybetterapp
+```
+
+### Multi-Agent Discovery
+
+This repository includes ready-to-use agent manifests (`.claude-plugin`, `.cursor-plugin`, `.codex-plugin`, `AGENTS.md`, `CLAUDE.md`) and synchronized skill directories for **Antigravity** (`.agent/skills`), **Universal / Codex** (`.agents/skills`, `.codex/skills`), **Claude Code** (`.claude/skills`), **Cursor** (`.cursor/skills`), **Gemini CLI** (`.gemini/skills`), **GitHub Copilot** (`.github/skills`), **Windsurf** (`.windsurf/skills`), **Kiro**, **OpenCode**, **Qoder**, **Rovo Dev**, **Trae**, **Trae China**, **Veto**, **Mistral Vibe**, **Devin**, **Hermes**, **Pi**, **Oh My Pi**, and **DeepSeek Harness**.
+
+For manual installation, copy the folders inside `skills/` into your agent's skills directory (for example `.agents/skills/`).
 
 Read the complete specification in [skills/gui-design/SKILL.md](skills/gui-design/SKILL.md).
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE) ([http://www.apache.org/licenses/](http://www.apache.org/licenses/)).

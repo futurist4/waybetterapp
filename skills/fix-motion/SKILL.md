@@ -1,6 +1,7 @@
 ---
 name: fix-motion
 description: Add, repair, or unify animations and transitions in a desktop or native app GUI (Rust, C++, Windows, or web-shell frameworks) using central timing tokens, interruptible motion, reduced-motion support, and zero idle CPU repainting.
+license: Apache-2.0
 metadata:
   argument-hint: "[views, overlays, or transitions to animate]"
 ---

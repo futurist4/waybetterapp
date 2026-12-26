@@ -1,6 +1,7 @@
 ---
 name: enhance-gui
 description: Restyle, modernize, and systematically upgrade an existing desktop or native app GUI (Rust, C++, Windows, or web-shell frameworks) by fixing root-cause tokens, shared components, spacing, motion, interaction states, and accessibility.
+license: Apache-2.0
 metadata:
   argument-hint: "[views or components to enhance]"
 ---

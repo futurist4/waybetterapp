@@ -1,0 +1,46 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "waybetterapp",
+  "metadata": {
+    "description": "Desktop and native App GUI skill suite for AI coding agents.",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "waybetterui",
+    "url": "https://github.com/waybetterui"
+  },
+  "plugins": [
+    {
+      "name": "waybetterapp",
+      "description": "Multi-command App GUI design, padding, motion, states, and audit suite for desktop and native apps.",
+      "version": "1.0.0",
+      "author": {
+        "name": "waybetterui",
+        "url": "https://github.com/waybetterui"
+      },
+      "source": "./",
+      "skills": [
+        "./skills/gui-design",
+        "./skills/build-gui",
+        "./skills/enhance-gui",
+        "./skills/audit-gui",
+        "./skills/fix-padding",
+        "./skills/fix-motion",
+        "./skills/fix-states"
+      ],
+      "category": "design",
+      "homepage": "https://github.com/waybetterui/waybetterapp",
+      "repository": "https://github.com/waybetterui/waybetterapp",
+      "license": "Apache-2.0",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop",
+        "gui",
+        "desktop"
+      ]
+    }
+  ]
+}

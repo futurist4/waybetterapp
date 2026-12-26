@@ -1,6 +1,7 @@
 ---
 name: gui-design
 description: Use when building, restyling, auditing or fixing the GUI of a desktop or native app (Rust, C++, Windows or web-shell frameworks). Requires visiting the reference sites for the stack before any GUI work. Enforces zero spacing and alignment defects, complete and purposeful motion, full interaction states and accessibility.
+license: Apache-2.0
 metadata:
   argument-hint: "[app, view, or audit target]"
 ---

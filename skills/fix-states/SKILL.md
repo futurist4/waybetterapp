@@ -1,6 +1,7 @@
 ---
 name: fix-states
 description: Fix missing interaction states (hover, pressed, focus-visible, selected, disabled, loading, error) and accessibility defects (keyboard navigation, contrast, targets, screen readers, AccessKit) across a desktop or native app GUI.
+license: Apache-2.0
 metadata:
   argument-hint: "[controls, forms, or accessibility issues to fix]"
 ---
