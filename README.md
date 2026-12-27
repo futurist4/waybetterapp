@@ -1,6 +1,6 @@
 # App GUI (`waybetterapp`)
 
-> Credits and acknowledgments: [waybetterui](https://github.com/waybetterui)
+> Credits and acknowledgments: [futurista](https://github.com/futurist4)
 
 ## What this project is
 
@@ -25,20 +25,20 @@ It splits the full workflow into focused commands so you can run a complete buil
 Install the full command suite directly from GitHub:
 
 ```bash
-npx skills add waybetterui/waybetterapp
+npx skills add futurist4/waybetterapp
 ```
 
 Or install a single command:
 
 ```bash
-npx skills add waybetterui/waybetterapp --skill enhance-gui
-npx skills add waybetterui/waybetterapp --skill fix-padding
+npx skills add futurist4/waybetterapp --skill enhance-gui
+npx skills add futurist4/waybetterapp --skill fix-padding
 ```
 
 ### Claude Code Plugin / Marketplace
 
 ```text
-/plugin marketplace add waybetterui/waybetterapp
+/plugin marketplace add futurist4/waybetterapp
 /plugin install waybetterapp@waybetterapp
 ```
 

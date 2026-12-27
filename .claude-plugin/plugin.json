@@ -3,11 +3,11 @@
   "description": "Multi-command App GUI design and audit suite for desktop and native apps (Rust, C++, Windows, and web shells) with unified tokens, zero spacing defects, purposeful motion, and accessibility.",
   "version": "1.0.0",
   "author": {
-    "name": "waybetterui",
-    "url": "https://github.com/waybetterui"
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
   },
-  "homepage": "https://github.com/waybetterui/waybetterapp",
-  "repository": "https://github.com/waybetterui/waybetterapp",
+  "homepage": "https://github.com/futurist4/waybetterapp",
+  "repository": "https://github.com/futurist4/waybetterapp",
   "license": "Apache-2.0",
   "keywords": [
     "agent-skills",

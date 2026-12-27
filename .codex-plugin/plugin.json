@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "Multi-command App GUI design and audit suite for desktop and native applications.",
   "author": {
-    "name": "waybetterui",
-    "url": "https://github.com/waybetterui"
+    "name": "futurista",
+    "url": "https://github.com/futurist4"
   },
-  "homepage": "https://github.com/waybetterui/waybetterapp",
-  "repository": "https://github.com/waybetterui/waybetterapp",
+  "homepage": "https://github.com/futurist4/waybetterapp",
+  "repository": "https://github.com/futurist4/waybetterapp",
   "license": "Apache-2.0",
   "keywords": [
     "agent-skills",
@@ -21,9 +21,9 @@
     "displayName": "WayBetterApp",
     "shortDescription": "Production-grade desktop and native app GUI skills.",
     "longDescription": "Multi-command skill suite for building, enhancing, auditing, and fixing desktop and native app GUIs with centralized tokens, zero spacing defects, purposeful motion, complete interaction states, and anti-slop UI hygiene.",
-    "developerName": "waybetterui",
+    "developerName": "futurista",
     "category": "Design",
-    "websiteURL": "https://github.com/waybetterui/waybetterapp",
+    "websiteURL": "https://github.com/futurist4/waybetterapp",
     "defaultPrompt": [
       "Audit this desktop GUI across layouts, interaction states, motion, and accessibility.",
       "Fix spacing, padding, and alignment defects from centralized tokens.",
